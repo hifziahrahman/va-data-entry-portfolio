@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="900" height="500" fill="#fffdf9"/><rect x="34" y="34" width="832" height="62" rx="10" fill="#35604c"/>
+<text x="58" y="73" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">DATA ENTRY · CONTACT RECORDS</text>
+<g font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff"><text x="58" y="139">RECORD ID</text><text x="190" y="139">FULL NAME</text><text x="390" y="139">EMAIL</text><text x="690" y="139">STATUS</text></g>
+<g stroke="#d7ddd4" fill="none"><path d="M34 157H866M34 224H866M34 291H866M34 358H866M34 425H866"/></g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#405049"><text x="58" y="198">DE-001</text><text x="190" y="198">Amelia Carter</text><text x="390" y="198">amelia@example.test</text><text x="58" y="265">DE-002</text><text x="190" y="265">Oliver Bennett</text><text x="390" y="265">oliver@example.test</text><text x="58" y="332">DE-003</text><text x="190" y="332">Sofia Martin</text><text x="390" y="332">sofia@example.test</text><text x="58" y="399">DE-004</text><text x="190" y="399">Lucas Wilson</text><text x="390" y="399">lucas@example.test</text></g>
+<g font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#35604c"><text x="690" y="198">COMPLETE</text><text x="690" y="265">COMPLETE</text><text x="690" y="332">COMPLETE</text><text x="690" y="399">COMPLETE</text></g>
+</svg>
